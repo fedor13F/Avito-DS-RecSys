@@ -1,0 +1,22 @@
+data: data
+output: answer.csv
+model: catboost_final.cbm
+batch_size: 500000
+threads: 4
+top_k: 10
+fallback_days: 7
+test_start_hour: -6
+train_windows: [train_0, train_1]
+query_groups: ["User & Session", "User × Microcat", "User × Region", "User × Group"]
+ranker:
+  loss_function: PairLogit
+  iterations: 500
+  learning_rate: 0.07
+  depth: 7
+  l2_leaf_reg: 5.0
+  border_count: 64
+  task_type: GPU
+  devices: "0:1"
+  random_seed: 42
+  verbose: 25
+  allow_writing_files: false
