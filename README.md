@@ -90,7 +90,7 @@ Recall усредняем по запросам. Для каждого запр�
 
 ## Быстрый старт
 
-Скачиваем [подготовленные данные][data] (`reproduce.zip`) и распаковываем их в `data/`. Проверяем [состав архива](docs/reproduction.md). Для запуска сохранённой модели достаточно CPU. Из корня проекта выполняем команды в Python 3.11.
+Скачиваем [подготовленные данные][[data](https://drive.google.com/file/d/1o9j1QdHAHgu9biXfcsBd-LIBur7r3eVt/view?usp=sharing)] (`reproduce.zip`) и распаковываем их в `data/`. Проверяем [состав архива](docs/reproduction.md). Для запуска сохранённой модели достаточно CPU. Из корня проекта выполняем команды в Python 3.11.
 
 ```bash
 python -m venv .venv
